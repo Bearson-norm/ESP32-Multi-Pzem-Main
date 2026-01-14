@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "ESP32-Multi-Pzem-Main",
+			"path": "."
+		},
+		{
+			"name": "ESP32-RFID-MQTT",
+			"path": "../Platformio-Project/ESP32-RFID-MQTT"
+		}
+	],
+	"settings": {}
+}
